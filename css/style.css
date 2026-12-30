@@ -49,3 +49,113 @@
 .nav-links a:hover {
     color: var(--primary-color);
 }
+
+/* =========================================
+   1. HERO SECTION STYLING
+   ========================================= */
+.hero {
+    display: flex;                  /* Aligns text and image side-by-side */
+    align-items: center;            /* Vertically centers items */
+    justify-content: space-between; /* Distributes space evenly between columns */
+    gap: 2rem;                      /* Space between text and image */
+    padding: 4rem 5%;               /* Inner spacing around the section */
+    background-color: #f1f5f9;      /* Light gray background color */
+    min-height: 80vh;               /* Minimum height of 80% of the viewport */
+}
+
+.hero-content {
+    flex: 1;                        /* Takes up 50% width on the left */
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;              /* Large main heading */
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.2;               /* Spacing between lines of text */
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 2rem;
+}
+
+/* Primary Call-to-Action Button */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 0.8rem 1.8rem;
+    border-radius: 6px;             /* Rounded button corners */
+    text-decoration: none;          /* Removes default link underline */
+    font-weight: 600;
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+/* Button Hover State */
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.hero-image {
+    flex: 1;                        /* Takes up 50% width on the right */
+}
+
+.hero-image img {
+    width: 100%;                    /* Makes image responsive inside its container */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Subtle drop shadow */
+}
+
+/* =========================================
+   2. SERVICES GRID STYLING
+   ========================================= */
+.services {
+    padding: 4rem 5%;
+    text-align: center;             /* Centers the section titles */
+}
+
+.section-title {
+    font-size: 2.2rem;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    color: #64748b;
+    margin-bottom: 3rem;
+}
+
+/* Responsive CSS Grid Layout */
+.services-grid {
+    display: grid;
+    /* Automatically adjusts columns based on screen width */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;                    /* Space between cards */
+}
+
+/* Individual Service Card Design */
+.service-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    text-align: left;               /* Left-aligns text inside each card */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.service-card:hover {
+    transform: translateY(-6px);    /* Lifts card slightly upward on hover */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.8rem;
+}
+
+.service-card p {
+    color: #475569;
+    line-height: 1.5;
+}
