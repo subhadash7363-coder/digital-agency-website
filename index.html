@@ -18,6 +18,8 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+        <button id="theme-toggle" class="theme-btn" title="Switch Theme">🌙</button>
+
     </header>
     <!-- =========================================
          1. HERO SECTION (Main Banner Area)
@@ -71,6 +73,168 @@
             </div>
         </div>
     </section>
+        <!-- =========================================
+         3. PORTFOLIO & CASE STUDY SECTION (Day 3 + Modal)
+         ========================================= -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">Our Portfolio</h2>
+        <p class="section-subtitle">Explore our recent creative work (Click any card for Case Study)</p>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Design</button>
+            <button class="filter-btn" data-filter="branding">Branding</button>
+            <button class="filter-btn" data-filter="marketing">Marketing</button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div class="portfolio-grid">
+            <!-- Project Card 1 -->
+            <div class="portfolio-item" data-category="web" 
+                 data-title="E-Commerce Platform" 
+                 data-client="UrbanCart India" 
+                 data-tools="HTML5, CSS Grid, JavaScript" 
+                 data-desc="Built a fast-loading online store that increased mobile checkout conversions by 45%.">
+                <img src="images/hero.jpg" alt="E-Commerce Website">
+                <div class="portfolio-info">
+                    <h3>E-Commerce Platform</h3>
+                    <p>Web Design • Click for Case Study</p>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            
+                
+                <div class="portfolio-info">
+                    <h3>Luxury Brand Identity</h3>
+                    <p>Branding • Click for Case Study</p>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="portfolio-item" data-category="marketing" 
+                 data-title="Social Growth Campaign" 
+                 data-client="FitLife Studio" 
+                 data-tools="SEO, Meta Ads, Analytics" 
+                 data-desc="Executed a 90-day digital campaign resulting in 3x organic lead generation.">
+                <img src="images/hero.jpg" alt="SEO Campaign">
+                <div class="portfolio-info">
+                    <h3>Social Growth Campaign</h3>
+                    <p>Marketing • Click for Case Study</p>
+                </div>
+            </div>
+
+            <!-- Project Card 4 -->
+            <div class="portfolio-item" data-category="web" 
+                 data-title="Fintech Dashboard UI" 
+                 data-client="PaySwift Solutions" 
+                 data-tools="UI/UX Design, CSS Flexbox, JS" 
+                 data-desc="Designed an intuitive analytics dashboard for tracking real-time business transactions.">
+                <img src="images/hero.jpg" alt="Mobile App UI">
+                <div class="portfolio-info">
+                    <h3>Fintech Dashboard UI</h3>
+                    <p>Web Design • Click for Case Study</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         4. ABOUT & TESTIMONIALS SECTION (Day 4 Work)
+         ========================================= -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2 class="section-title">About CreativeStudio</h2>
+            <p>We are a passionate team of designers, developers, and strategists dedicated to turning bold ideas into high-performing digital products.</p>
+            
+            <!-- Agency Key Statistics -->
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>120+</h3>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="stat-box">
+                    <h3>50+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-box">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="testimonials">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Trusted by startups and global brands</p>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"CreativeStudio completely transformed our online presence. Our website traffic doubled within two months!"</p>
+                <h4>— Aarav Sharma, TechNova</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>"Professional team with great attention to design details. Highly recommended for branding and web projects."</p>
+                <h4>— Priya Patel, Aura Lifestyle</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         5. INTERACTIVE PROJECT COST ESTIMATOR
+         ========================================= -->
+    <section id="estimator" class="estimator">
+        <h2 class="section-title">Instant Project Cost Estimator</h2>
+        <p class="section-subtitle">Select the services you need to get an instant budget & timeline estimate</p>
+
+        <div class="estimator-box">
+            <!-- Service Selection Checkboxes -->
+            <div class="estimator-options">
+                <label class="option-card">
+                    <input type="checkbox" class="service-check" value="15000" data-days="7">
+                    <span>Website Design & Development (₹15,000)</span>
+                </label>
+
+                <label class="option-card">
+                    <input type="checkbox" class="service-check" value="8000" data-days="4">
+                    <span>UI/UX Wireframing & Prototype (₹8,000)</span>
+                </label>
+
+                <label class="option-card">
+                    <input type="checkbox" class="service-check" value="10000" data-days="5">
+                    <span>Complete Brand Identity & Logo (₹10,000)</span>
+                </label>
+
+                <label class="option-card">
+                    <input type="checkbox" class="service-check" value="12000" data-days="10">
+                    <span>SEO & Digital Marketing Setup (₹12,000)</span>
+                </label>
+            </div>
+
+            <!-- Live Calculation Result Display -->
+            <div class="estimator-result">
+                <h3>Estimated Budget: <span id="total-cost">₹0</span></h3>
+                <p>Estimated Delivery Time: <strong id="total-days">0 Days</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         6. PROJECT CASE STUDY MODAL (Hidden by Default)
+         ========================================= -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <h2 id="modal-title">Project Title</h2>
+            <p class="modal-meta"><strong>Client:</strong> <span id="modal-client"></span> | <strong>Tools:</strong> <span id="modal-tools"></span></p>
+            <p id="modal-desc" class="modal-description"></p>
+        </div>
+    </div>
+
 
 
     <script src="js/script.js"></script>
