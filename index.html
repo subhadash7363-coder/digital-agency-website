@@ -8,6 +8,9 @@
 </head>
 <body>
 
+    <!-- =========================================
+         1. STICKY NAVBAR & THEME TOGGLE
+         ========================================= -->
     <header class="navbar">
         <div class="logo">CreativeStudio</div>
         <nav>
@@ -15,72 +18,62 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#estimator">Estimator</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
         <button id="theme-toggle" class="theme-btn" title="Switch Theme">🌙</button>
-
     </header>
+
     <!-- =========================================
-         1. HERO SECTION (Main Banner Area)
+         2. HERO SECTION (Main Banner Area)
          ========================================= -->
     <section id="home" class="hero">
-        <!-- Left Side: Main Headline, Tagline, and Call-to-Action Button -->
         <div class="hero-content">
             <h1>We Build Digital Experiences That Grow Your Brand</h1>
             <p>A creative studio specializing in modern web design, branding, and digital marketing solutions.</p>
             <a href="#services" class="btn-primary">Explore Services</a>
         </div>
-
-        <!-- Right Side: Hero Banner Image -->
         <div class="hero-image">
             <img src="images/hero.jpg" alt="Creative Digital Agency Team">
         </div>
     </section>
 
     <!-- =========================================
-         2. SERVICES SECTION (Agency Offerings)
+         3. SERVICES SECTION (Agency Offerings)
          ========================================= -->
     <section id="services" class="services">
-        <!-- Section Heading & Subtitle -->
         <h2 class="section-title">Our Services</h2>
         <p class="section-subtitle">What we can do for your business</p>
 
-        <!-- Responsive CSS Grid Container for Service Cards -->
         <div class="services-grid">
-            <!-- Service Card 1: Web Development -->
             <div class="service-card">
                 <h3>Web Development</h3>
                 <p>Fast, responsive, and modern websites built with clean code.</p>
             </div>
-
-            <!-- Service Card 2: UI/UX Design -->
             <div class="service-card">
                 <h3>UI/UX Design</h3>
                 <p>User-friendly interfaces designed to engage and convert visitors.</p>
             </div>
-
-            <!-- Service Card 3: Digital Marketing -->
             <div class="service-card">
                 <h3>Digital Marketing</h3>
                 <p>Data-driven SEO and social media strategies to boost your reach.</p>
             </div>
-
-            <!-- Service Card 4: Brand Strategy -->
             <div class="service-card">
                 <h3>Brand Strategy</h3>
                 <p>Memorable brand identities that set you apart from competitors.</p>
             </div>
         </div>
     </section>
-        <!-- =========================================
-         3. PORTFOLIO & CASE STUDY SECTION (Day 3 + Modal)
+
+    <!-- =========================================
+         4. PORTFOLIO & CASE STUDY SECTION
          ========================================= -->
     <section id="portfolio" class="portfolio">
         <h2 class="section-title">Our Portfolio</h2>
         <p class="section-subtitle">Explore our recent creative work (Click any card for Case Study)</p>
 
-        <!-- Category Filter Buttons -->
         <div class="filter-buttons">
             <button class="filter-btn active" data-filter="all">All</button>
             <button class="filter-btn" data-filter="web">Web Design</button>
@@ -88,14 +81,9 @@
             <button class="filter-btn" data-filter="marketing">Marketing</button>
         </div>
 
-        <!-- Portfolio Cards Grid -->
         <div class="portfolio-grid">
             <!-- Project Card 1 -->
-            <div class="portfolio-item" data-category="web" 
-                 data-title="E-Commerce Platform" 
-                 data-client="UrbanCart India" 
-                 data-tools="HTML5, CSS Grid, JavaScript" 
-                 data-desc="Built a fast-loading online store that increased mobile checkout conversions by 45%.">
+            <div class="portfolio-item" data-category="web" data-title="E-Commerce Platform" data-client="UrbanCart India" data-tools="HTML5, CSS Grid, JavaScript" data-desc="Built a fast-loading online store that increased mobile checkout conversions by 45%.">
                 <img src="images/hero.jpg" alt="E-Commerce Website">
                 <div class="portfolio-info">
                     <h3>E-Commerce Platform</h3>
@@ -104,7 +92,8 @@
             </div>
 
             <!-- Project Card 2 -->
-            
+             <div class="portfolio-item" data-category="branding" data-title="Brand Identity" data-client="Nova Studio" data-tools="Figma, Design" data-desc="Created a complete visual identity.">
+                <img src="images/hero.jpg" alt="Brand Identity">
                 
                 <div class="portfolio-info">
                     <h3>Luxury Brand Identity</h3>
@@ -113,11 +102,7 @@
             </div>
 
             <!-- Project Card 3 -->
-            <div class="portfolio-item" data-category="marketing" 
-                 data-title="Social Growth Campaign" 
-                 data-client="FitLife Studio" 
-                 data-tools="SEO, Meta Ads, Analytics" 
-                 data-desc="Executed a 90-day digital campaign resulting in 3x organic lead generation.">
+            <div class="portfolio-item" data-category="marketing" data-title="Social Growth Campaign" data-client="FitLife Studio" data-tools="SEO, Meta Ads, Analytics" data-desc="Executed a 90-day digital campaign resulting in 3x organic lead generation.">
                 <img src="images/hero.jpg" alt="SEO Campaign">
                 <div class="portfolio-info">
                     <h3>Social Growth Campaign</h3>
@@ -126,11 +111,7 @@
             </div>
 
             <!-- Project Card 4 -->
-            <div class="portfolio-item" data-category="web" 
-                 data-title="Fintech Dashboard UI" 
-                 data-client="PaySwift Solutions" 
-                 data-tools="UI/UX Design, CSS Flexbox, JS" 
-                 data-desc="Designed an intuitive analytics dashboard for tracking real-time business transactions.">
+            <div class="portfolio-item" data-category="web" data-title="Fintech Dashboard UI" data-client="PaySwift Solutions" data-tools="UI/UX Design, CSS Flexbox, JS" data-desc="Designed an intuitive analytics dashboard for tracking real-time business transactions.">
                 <img src="images/hero.jpg" alt="Mobile App UI">
                 <div class="portfolio-info">
                     <h3>Fintech Dashboard UI</h3>
@@ -139,16 +120,14 @@
             </div>
         </div>
     </section>
-
     <!-- =========================================
-         4. ABOUT & TESTIMONIALS SECTION (Day 4 Work)
+         5. ABOUT & TESTIMONIALS SECTION
          ========================================= -->
     <section id="about" class="about">
         <div class="about-content">
             <h2 class="section-title">About CreativeStudio</h2>
             <p>We are a passionate team of designers, developers, and strategists dedicated to turning bold ideas into high-performing digital products.</p>
             
-            <!-- Agency Key Statistics -->
             <div class="stats-grid">
                 <div class="stat-box">
                     <h3>120+</h3>
@@ -166,7 +145,6 @@
         </div>
     </section>
 
-    <!-- Client Testimonials -->
     <section class="testimonials">
         <h2 class="section-title">What Our Clients Say</h2>
         <p class="section-subtitle">Trusted by startups and global brands</p>
@@ -176,7 +154,6 @@
                 <p>"CreativeStudio completely transformed our online presence. Our website traffic doubled within two months!"</p>
                 <h4>— Aarav Sharma, TechNova</h4>
             </div>
-
             <div class="testimonial-card">
                 <p>"Professional team with great attention to design details. Highly recommended for branding and web projects."</p>
                 <h4>— Priya Patel, Aura Lifestyle</h4>
@@ -185,37 +162,32 @@
     </section>
 
     <!-- =========================================
-         5. INTERACTIVE PROJECT COST ESTIMATOR
+         6. INTERACTIVE PROJECT COST ESTIMATOR
          ========================================= -->
     <section id="estimator" class="estimator">
         <h2 class="section-title">Instant Project Cost Estimator</h2>
         <p class="section-subtitle">Select the services you need to get an instant budget & timeline estimate</p>
 
         <div class="estimator-box">
-            <!-- Service Selection Checkboxes -->
             <div class="estimator-options">
                 <label class="option-card">
                     <input type="checkbox" class="service-check" value="15000" data-days="7">
                     <span>Website Design & Development (₹15,000)</span>
                 </label>
-
                 <label class="option-card">
                     <input type="checkbox" class="service-check" value="8000" data-days="4">
                     <span>UI/UX Wireframing & Prototype (₹8,000)</span>
                 </label>
-
                 <label class="option-card">
                     <input type="checkbox" class="service-check" value="10000" data-days="5">
                     <span>Complete Brand Identity & Logo (₹10,000)</span>
                 </label>
-
                 <label class="option-card">
                     <input type="checkbox" class="service-check" value="12000" data-days="10">
                     <span>SEO & Digital Marketing Setup (₹12,000)</span>
                 </label>
             </div>
 
-            <!-- Live Calculation Result Display -->
             <div class="estimator-result">
                 <h3>Estimated Budget: <span id="total-cost">₹0</span></h3>
                 <p>Estimated Delivery Time: <strong id="total-days">0 Days</strong></p>
@@ -224,7 +196,7 @@
     </section>
 
     <!-- =========================================
-         6. PROJECT CASE STUDY MODAL (Hidden by Default)
+         7. PROJECT CASE STUDY MODAL
          ========================================= -->
     <div id="project-modal" class="modal">
         <div class="modal-content">
@@ -235,8 +207,33 @@
         </div>
     </div>
 
+    <!-- =========================================
+         8. CONTACT US SECTION (Connected to MongoDB)
+         ========================================= -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Start Your Project Today</h2>
+        <p class="section-subtitle">Send us a message and our team will get back to you within 24 hours</p>
 
+        <form id="contact-form" class="contact-form">
+            <div class="form-row">
+                <input type="text" id="contact-name" placeholder="Your Full Name" required>
+                <input type="email" id="contact-email" placeholder="Your Email Address" required>
+            </div>
+            <textarea id="contact-message" rows="4" placeholder="Tell us about your project..." required></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+            <p id="form-status" class="form-status"></p>
+        </form>
+    </section>
 
+    <!-- =========================================
+         9. FOOTER SECTION
+         ========================================= -->
+    <footer class="footer">
+        <div class="logo">CreativeStudio</div>
+        <p>© 2027 CreativeStudio Digital Agency. Built by Subhashree Dash.</p>
+    </footer>
+
+    <!-- Link to External JavaScript File -->
     <script src="js/script.js"></script>
 </body>
 </html>
